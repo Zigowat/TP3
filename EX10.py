@@ -1,4 +1,4 @@
-n = input("donner moi votre nombre: ")
+n = input("donnez moi votre nombre: ")
 s=0
 for i in n :
     i=int(i)
