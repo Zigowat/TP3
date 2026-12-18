@@ -1,5 +1,5 @@
-x = int(input("doner moi la valeur de x: "))
-n = int(input("doner moi la valeur de n: "))
+x = int(input("donez moi la valeur de x: "))
+n = int(input("donez moi la valeur de n: "))
 p = 1
 i = 0
 while i != n:
