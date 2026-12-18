@@ -1,4 +1,4 @@
-ch=input("donner moi le mots: ")
+ch=input("donnez moi le mots: ")
 v=""
 for i in ch:
     v=i+v
