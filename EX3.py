@@ -1,4 +1,4 @@
-x = input("doner moi un nombre: ")
+x = input("donez moi un nombre: ")
 i=0
 for c in x:
     i=1+i
