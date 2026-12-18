@@ -1,4 +1,4 @@
-ch = input('donner moi votre phrase: ')
+ch = input('donnez moi votre phrase: ')
 v=""
 for c in ch:
     v=c+v
